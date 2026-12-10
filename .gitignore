@@ -1,0 +1,11 @@
+*.o
+*.out
+/build/
+.idea/
+.DS_Store
+**/datos.txt
+**/e1
+**/e2
+**/e3
+**/aux
+**/exercise[1-6]
